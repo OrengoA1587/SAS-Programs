@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_inches_array",
+  "source_file": "SAS-University-main/CHP13/Inches.sas",
+  "source_blob_sha": "30556f7d78c0e5791b662777e7a966cf868a321d",
+  "source_commit": "a18c0491cec7a3a6bf385f31e0f2634554c666cc",
+  "notes": "Script copied unmodified; all data is inline datalines; autoexec only caps obs at 100."
+}
