@@ -1,0 +1,46 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Program Speed found in /folders/myfolders/Chp_8*/
+4          /*This program inputs 10 speed readings per Method A, B and C
+5          /*Programmer: Anthony Orengo
+6          Date Written: September 24, 2019;*/
+7
+8
+9          data Speed;
+10         /* Do statement to initiate loop for methods A,B,C*/
+11         do Method = 'A','B','C';
+12         /*Do statement used to assign 10 speeds per method*/
+13         do SpeedRead = 1 to 10;
+14         	/*Inputs the speed reading from the datalines*/
+15         	input Score@;
+16         	output;
+17         	/*Two "End" used to close each do statement*/
+18         end;
+19         end;
+20
+21         datalines;
+25         ;
+26         run;
+NOTE: DATA WORK.SPEED
+
+NOTE: Processing inline DATALINES (3 lines)
+NOTE: Character values have been converted to numeric values at the places given by: (Line):(Column).
+      11:13   11:17   11:21
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.SPEED has 30 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+27         /*Displays results for data set Speed*/
+28         title "Listing for Speed";
+29         proc print data = Speed;
+30         run;
+NOTE: PROC PRINT data=WORK.SPEED
+
+
+NOTE: There were 30 observations read from the data set WORK.SPEED.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

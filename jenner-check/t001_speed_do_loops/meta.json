@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_speed_do_loops",
+  "source_file": "SAS-University-main/Chp_8/Speed.sas",
+  "source_blob_sha": "89e0f18e0a8d65ce9de06809263d189d036fd53f",
+  "source_commit": "a18c0491cec7a3a6bf385f31e0f2634554c666cc",
+  "notes": "Script copied unmodified; all data is inline datalines; autoexec only caps obs at 100."
+}

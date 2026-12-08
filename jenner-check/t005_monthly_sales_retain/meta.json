@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_monthly_sales_retain",
+  "source_file": "SAS-University-main/Chp_8/MonthlySales.sas",
+  "source_blob_sha": "900921701f7c1355110a4a9e49a7517ef8e34df0",
+  "source_commit": "a18c0491cec7a3a6bf385f31e0f2634554c666cc",
+  "notes": "Script copied unmodified; all data is inline datalines; autoexec only caps obs at 100."
+}

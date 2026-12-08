@@ -1,0 +1,10 @@
+                                                   Listing for Inches              03:31 Tuesday, December 8, 2026     1
+
+                    Obs    Species    Weight    Length1    Length2    Length3     Height     Width
+
+                     1      Bream       242      9.1339    10.0000    11.8110    4.53543    1.58268
+                     2      Bream       290      9.4488    10.3543    12.2835    4.91339    1.69512
+                     3      Bream       340      9.4094    10.4331    12.2441    4.87315    1.84886
+                     4      Bream       363     10.3543    11.4173    13.1890    5.01181    1.75413
+                     5      Bream       430     10.4331    11.4173    13.3858    4.89921    2.02126
+

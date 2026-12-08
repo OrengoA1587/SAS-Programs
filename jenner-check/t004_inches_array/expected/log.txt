@@ -1,0 +1,42 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Program Inches found in /folders/myfolders/Chp_Proj
+4          This program uses an array to convert centimeters to inches
+5          for variables Length1 Length2 Length3 Height Width.
+6          Programmer: Anthony Orengo
+7          Date Written: October 26 2019*/
+8
+9          data Inches;
+10         input Species $ 1-9 Weight 10-12 Length1 13-16 Length2 17-20 Length3 21-24 Height 25-31 Width 32-37;
+11         /*Groups the variables together to compute the formula in
+12         one data step.*/
+13         array CM {5} Length1 Length2 Length3 Height Width;
+14         do i = 1 to 5;
+15         /*Formula used to convert CM to In*/
+16         CM [i] = CM [i]/2.54;
+17         end;
+18         /*Eliminates the variable "i" fromt he data table*/
+19         drop i;
+20         datalines;
+26         ;
+27
+NOTE: DATA WORK.INCHES
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: The data set WORK.INCHES has 5 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+28         /*Displays a table with results for dataset Inches*/
+29         title "Listing for Inches";
+30         proc print data = Inches;
+31         run;
+NOTE: PROC PRINT data=WORK.INCHES
+
+
+NOTE: There were 5 observations read from the data set WORK.INCHES.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

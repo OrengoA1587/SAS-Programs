@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-08T03:30:58.226093Z",
+  "_captured_run_id": "r_809c0eac724946ada3690e4bbcb62813",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SPEED has 30 observations and 3 variables.",
+    "NOTE: There were 30 observations read from the data set WORK.SPEED."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

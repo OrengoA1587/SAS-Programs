@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_passing_temp_array",
+  "source_file": "SAS-University-main/CHP13/PassingQ5.sas",
+  "source_blob_sha": "b87440b2d6726b4296adac0cfad9d13a2c3d50e3",
+  "source_commit": "a18c0491cec7a3a6bf385f31e0f2634554c666cc",
+  "notes": "Script copied unmodified; all data is inline datalines; autoexec only caps obs at 100."
+}
